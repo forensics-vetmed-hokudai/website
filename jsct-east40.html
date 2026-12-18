@@ -924,6 +924,422 @@
       font-size: 0.82rem;
     }
 
+
+    .section,
+    .session-block,
+    .keynote-card {
+      scroll-margin-top: 96px;
+    }
+
+    /* ========== ABSTRACT CLOSED BANNER ========== */
+    .abstract-closed-card {
+      position: relative;
+      overflow: hidden;
+      padding: 32px 38px;
+      background: var(--gray-100);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-xl);
+    }
+
+    .abstract-closed-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 5px;
+      background: linear-gradient(180deg, var(--gray-500), var(--gold));
+      border-radius: 999px 0 0 999px;
+    }
+
+    .closed-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 14px;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: var(--black);
+      color: var(--white);
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.10em;
+    }
+
+    .abstract-closed-lead {
+      margin: 0 0 10px;
+      color: var(--black);
+      font-size: 1.08rem;
+      font-weight: 800;
+      line-height: 1.75;
+    }
+
+    .abstract-closed-note {
+      margin: 0;
+      color: var(--gray-700);
+      font-size: 0.96rem;
+      font-weight: 600;
+    }
+
+    .abstract-closed-note a {
+      color: var(--green-deep);
+      font-weight: 800;
+      text-decoration: underline;
+      text-decoration-color: var(--gold);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    .abstract-closed-note a:hover,
+    .abstract-closed-note a:focus-visible {
+      color: var(--green);
+      outline: none;
+    }
+
+    .abstract-archive {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--gray-300);
+    }
+
+    .abstract-archive summary {
+      cursor: pointer;
+      color: var(--gray-700);
+      font-size: 0.9rem;
+      font-weight: 700;
+      list-style: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .abstract-archive summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .abstract-archive summary::before {
+      content: "▸";
+      color: var(--gold);
+      transition: transform 0.2s ease;
+    }
+
+    .abstract-archive[open] summary::before {
+      transform: rotate(90deg);
+    }
+
+    .abstract-archive .abstract-intro {
+      margin: 14px 0 0;
+      color: var(--gray-700);
+      font-size: 0.92rem;
+      line-height: 1.8;
+    }
+
+    /* ========== PROGRAM ========== */
+    .program-heading-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .program-timeline {
+      display: grid;
+      gap: 18px;
+    }
+
+    .program-milestone {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 18px;
+      align-items: center;
+      padding: 16px 24px;
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-left: 4px solid var(--black);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 6px 20px rgba(17, 17, 17, 0.04);
+    }
+
+    .milestone-time {
+      color: var(--black);
+      font-size: 0.92rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.03em;
+    }
+
+    .milestone-title {
+      color: var(--black);
+      font-size: 1.02rem;
+      font-weight: 800;
+    }
+
+    .program-break {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 18px;
+      align-items: center;
+      padding: 13px 24px;
+      background: var(--gray-100);
+      border: 1px dashed var(--gray-300);
+      border-radius: var(--radius-lg);
+    }
+
+    .break-time {
+      color: var(--gray-700);
+      font-size: 0.88rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.03em;
+    }
+
+    .break-title {
+      color: var(--gray-700);
+      font-size: 0.94rem;
+      font-weight: 700;
+    }
+
+    .session-block {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-xl);
+      box-shadow: 0 14px 36px rgba(17, 17, 17, 0.05);
+      overflow: hidden;
+    }
+
+    .session-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px 18px;
+      padding: 18px 26px;
+      background: var(--gray-100);
+      border-bottom: 1px solid var(--gray-200);
+      color: var(--black);
+    }
+
+    .session-time {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--white);
+      border: 1px solid var(--gray-300);
+      color: var(--gray-900);
+      font-size: 0.86rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.04em;
+    }
+
+    .session-title {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      flex: 1 1 auto;
+    }
+
+    .session-count {
+      padding: 3px 11px;
+      border-radius: 999px;
+      background: var(--gray-200);
+      color: var(--gray-700);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .talk-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .talk-item {
+      display: grid;
+      grid-template-columns: 150px minmax(0, 1fr);
+      gap: 20px;
+      padding: 22px 26px;
+      border-top: 1px solid var(--gray-200);
+    }
+
+    .talk-item:first-child {
+      border-top: 0;
+    }
+
+    .talk-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      padding-top: 2px;
+    }
+
+    .talk-time {
+      color: var(--green-deep);
+      font-size: 0.9rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.03em;
+    }
+
+    .talk-number {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      background: rgba(183, 154, 86, 0.10);
+      color: var(--black);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .talk-title {
+      margin: 0 0 8px;
+      color: var(--black);
+      font-size: 1.03rem;
+      font-weight: 800;
+      line-height: 1.55;
+    }
+
+    .talk-title-num {
+      color: var(--green-deep);
+      margin-right: 2px;
+    }
+
+    .talk-authors {
+      margin: 0 0 8px;
+      color: var(--ink);
+      font-size: 0.94rem;
+      font-weight: 600;
+      line-height: 1.7;
+    }
+
+    .talk-affils {
+      margin: 0;
+      color: var(--gray-700);
+      font-size: 0.86rem;
+      font-weight: 500;
+      line-height: 1.65;
+    }
+
+    .talk-affil-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 2px;
+      color: var(--gray-700);
+      font-size: 0.85rem;
+      font-weight: 500;
+      line-height: 1.6;
+    }
+
+    .talk-authors sup,
+    .talk-affils sup,
+    .talk-affil-list sup {
+      font-size: 0.72em;
+      line-height: 0;
+      vertical-align: super;
+      color: var(--green-deep);
+      font-weight: 700;
+      margin-right: 1px;
+    }
+
+    .keynote-card {
+      position: relative;
+      overflow: hidden;
+      padding: 30px 34px 30px 38px;
+      background: linear-gradient(135deg, rgba(183, 154, 86, 0.10) 0%, var(--gray-100) 55%, var(--white) 100%);
+      border: 1px solid rgba(183, 154, 86, 0.55);
+      border-radius: var(--radius-xl);
+      box-shadow: 0 16px 40px rgba(17, 17, 17, 0.06);
+    }
+
+    .keynote-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 6px;
+      background: linear-gradient(180deg, var(--gold), var(--green));
+    }
+
+    .keynote-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 14px;
+      margin-bottom: 10px;
+    }
+
+    .keynote-kicker {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 12px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--black);
+      font-size: 0.76rem;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .keynote-time {
+      color: var(--green-deep);
+      font-size: 0.94rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.04em;
+    }
+
+    .keynote-title {
+      margin: 0 0 14px;
+      color: var(--black);
+      font-size: 1.32rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+    }
+
+    .keynote-speaker-wrap {
+      padding-top: 14px;
+      border-top: 1px solid rgba(183, 154, 86, 0.35);
+    }
+
+    .keynote-speaker {
+      margin: 0 0 4px;
+      color: var(--black);
+      font-size: 1.12rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .keynote-affil {
+      margin: 0;
+      color: var(--gray-700);
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+
+    @media print {
+
+      .site-header,
+      .program-heading-actions {
+        display: none !important;
+      }
+
+      .session-block,
+      .talk-item,
+      .keynote-card {
+        break-inside: avoid;
+      }
+    }
+
     /* ========== RESPONSIVE ========== */
     @media (max-width: 920px) {
       .header-inner {
@@ -1073,6 +1489,49 @@
         grid-template-columns: 1fr;
         gap: 3px;
       }
+
+      .abstract-closed-card {
+        padding: 24px 20px 24px 26px;
+        border-radius: 18px;
+      }
+
+      .program-heading-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .program-milestone,
+      .program-break {
+        grid-template-columns: 1fr;
+        gap: 4px;
+        padding: 14px 18px;
+      }
+
+      .session-block,
+      .keynote-card {
+        border-radius: 18px;
+      }
+
+      .session-header {
+        padding: 16px 18px;
+      }
+
+      .talk-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 18px;
+      }
+
+      .talk-meta {
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .keynote-card {
+        padding: 24px 20px 24px 26px;
+      }
     }
   </style>
 </head>
@@ -1088,32 +1547,28 @@
         <span class="brand-text">第40回日本中毒学会 東日本地方会学術集会</span>
       </a>
 
-      <nav class="nav-actions" aria-label="資料へのリンク">
-        <a class="nav-button accent" href="#news" target="_blank" rel="noopener">
+      <nav class="nav-actions" aria-label="ページ内ナビゲーション">
+        <a class="nav-button accent" href="#news">
           <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true">
             <path fill="currentColor" d="M6 2h9l5 5v15H6V2Zm8 1.8V8h4.2L14 3.8ZM8 12v7h10v-7H8Z" />
           </svg>
           新着情報
         </a>
-        <a class="nav-button accent" href="#registration" target="_blank" rel="noopener">
+        <a class="nav-button accent" href="#registration">
           <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path fill="currentColor" d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm2 4v2h6V7H9Zm0 4v2h6v-2H9Zm0 4v2h4v-2H9Z" />
+            <path fill="currentColor"
+              d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm2 4v2h6V7H9Zm0 4v2h6v-2H9Zm0 4v2h4v-2H9Z" />
           </svg>
           参加登録
         </a>
-        <a class="nav-button accent" href="#abstract" target="_blank" rel="noopener">
+        <a class="nav-button accent" href="#program">
           <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path fill="currentColor" d="M6 2h9l5 5v15H6V2Zm8 1.8V8h4.2L14 3.8ZM8 12v7h10v-7H8Z" />
+            <path fill="currentColor"
+              d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm1 10.4 3.2 1.9a1 1 0 1 1-1 1.7l-3.7-2.2A1 1 0 0 1 11 13V7a1 1 0 1 1 2 0v5.4Z" />
           </svg>
-          演題募集
+          プログラム
         </a>
-        <!-- <a class="nav-button accent" href="pdf/timetable.pdf" target="_blank" rel="noopener">
-          <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path fill="currentColor" d="M6 2h9l5 5v15H6V2Zm8 1.8V8h4.2L14 3.8ZM8 12v7h10v-7H8Z" />
-          </svg>
-          タイムテーブル
-        </a> -->
-        <a class="nav-button" href="#access" target="_blank" rel="noopener">
+        <a class="nav-button" href="#access">
           <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true">
             <path fill="currentColor"
               d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z" />
@@ -1137,6 +1592,16 @@
             <span class="name">日本中毒学会<br>東日本地方会学術集会</span>
           </h1>
           <p class="hero-subtitle">北海道大学大学院獣医学研究院にて、対面・オンデマンド配信のハイブリッド形式で開催します。</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#program">プログラムを見る</a>
+            <a class="secondary-button" href="pdf/第40回日本中毒学会東日本地方会_プログラム.pdf" download="第40回日本中毒学会東日本地方会_プログラム.pdf">
+              <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor"
+                  d="M12 3a1 1 0 0 1 1 1v9.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1ZM5 19a1 1 0 1 1 0-2h14a1 1 0 1 1 0 2H5Z" />
+              </svg>
+              プログラムPDFをダウンロード
+            </a>
+          </div>
         </div>
 
         <aside class="hero-panel" aria-label="開催概要サマリー">
@@ -1147,6 +1612,10 @@
             <span class="weekday">土曜日</span>
           </div>
           <dl class="meta-list">
+            <div class="meta-item">
+              <dt>開催時間</dt>
+              <dd>10:00～16:25</dd>
+            </div>
             <div class="meta-item">
               <dt>会場</dt>
               <dd>北海道大学獣医学部 講堂</dd>
@@ -1197,7 +1666,7 @@
             学際的な視点から議論を深めたいと考えております。また、若手研究者や学生にも積極的に参加いただき、
             次世代の中毒学を担う人材育成の場となることを期待しております。<br>
           </p>
-           <p class="greetings-body">
+          <p class="greetings-body">
             北海道大学は札幌市の中心部に位置しながら豊かな自然環境に囲まれたキャンパスを有しております。
             冬の北海道ではありますが、活発な学術交流とともに札幌ならではの魅力も感じていただければ幸いです。<br>
             多くの皆様のご参加を心よりお待ち申し上げております。<br>
@@ -1223,12 +1692,14 @@
 
         <div class="news-list">
           <div class="news-item">
+            <span class="news-date">2026.12.18</span>
+            <span class="news-text"><a href="#program"
+                style="color:var(--green-deep);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px;">プログラム</a>を公開しました。また、一般演題の募集を締め切りました。</span>
+          </div>
+          <div class="news-item">
             <span class="news-date">2026.08.07</span>
             <span class="news-text">会長挨拶と参加登録を更新しました。</span>
           </div>
-        </div>
-        
-        <div class="news-list">
           <div class="news-item">
             <span class="news-date">2026.06.07</span>
             <span class="news-text">第40回日本中毒学会東日本地方会学術集会のウェブサイトを公開しました。</span>
@@ -1249,12 +1720,15 @@
 
         <div class="registration-card">
           <p class="registration-message">
-            参加登録は<a href="https://eventpay.jp/event_info?shop_code=5828840580681023&amp;EventCode=P673640075" target="_blank" rel="noopener noreferrer">ここ</a>からお願いいたします。
+            参加登録は<a href="https://eventpay.jp/event_info?shop_code=5828840580681023&amp;EventCode=P673640075"
+              target="_blank" rel="noopener noreferrer">ここ</a>からお願いいたします。
           </p>
           <figure class="registration-qr-wrap">
-            <a class="registration-qr-link" href="https://eventpay.jp/event_info?shop_code=5828840580681023&amp;EventCode=P673640075" target="_blank" rel="noopener noreferrer"
-              aria-label="参加登録ページを新しいタブで開く">
-              <img class="registration-qr" src="eventpay_registration_qr.png" alt="参加登録ページのQRコード" width="190" height="190">
+            <a class="registration-qr-link"
+              href="https://eventpay.jp/event_info?shop_code=5828840580681023&amp;EventCode=P673640075" target="_blank"
+              rel="noopener noreferrer" aria-label="参加登録ページを新しいタブで開く">
+              <img class="registration-qr" src="eventpay_registration_qr.png" alt="参加登録ページのQRコード" width="190"
+                height="190">
             </a>
             <figcaption class="registration-qr-caption">QRコードからも参加登録できます</figcaption>
           </figure>
@@ -1272,16 +1746,25 @@
           </div>
         </div>
 
-        <p class="abstract-intro">
-          演題募集締め切り：2026年12月3日<br>
-          演題申込方法：forensic[]vetmed.hokudai.ac.jp にWordファイルを添付して送付してください。<br>
-         ・演題名<br>
-         ・所属・所属住所<br>
-         ・演者名（筆頭演者・共同演者、発表者に〇をつけてください）<br>
-         ・連絡先（メールアドレス・電話番号）<br>
-         ・抄録本文<br>
-         ※演題名から抄録本文末尾まで600文字以内としてください。<br>
-        </p>
+        <div class="abstract-closed-card">
+          <span class="closed-badge">受付終了</span>
+          <p class="abstract-closed-lead">一般演題の募集は、2026年12月3日をもって締め切りました。多数のご応募をいただき、誠にありがとうございました。</p>
+          <p class="abstract-closed-note">発表時間および演題一覧につきましては、下記の<a href="#program">プログラム</a>をご確認ください。</p>
+
+          <details class="abstract-archive">
+            <summary>募集要項（受付終了）を見る</summary>
+            <p class="abstract-intro">
+              演題募集締め切り：2026年12月3日（終了）<br>
+              演題申込方法：forensic[]vetmed.hokudai.ac.jp にWordファイルを添付して送付<br>
+              ・演題名<br>
+              ・所属・所属住所<br>
+              ・演者名（筆頭演者・共同演者、発表者に〇をつけてください）<br>
+              ・連絡先（メールアドレス・電話番号）<br>
+              ・抄録本文<br>
+              ※演題名から抄録本文末尾まで600文字以内
+            </p>
+          </details>
+        </div>
 
         <!-- 許可が出るまで非表示
         <div class="abstract-cards">
@@ -1302,7 +1785,328 @@
       </section>
     </div>
 
-    <!-- 5. ACCESS / 会場アクセス -->
+    <!-- 5. PROGRAM / プログラム -->
+    <div class="section-wrapper">
+      <section class="section" id="program" aria-labelledby="program-title">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">Program</span>
+            <h2 id="program-title">プログラム</h2>
+          </div>
+          <div class="program-heading-actions">
+            <a class="primary-button" href="pdf/第40回日本中毒学会東日本地方会_プログラム.pdf" download="第40回日本中毒学会東日本地方会_プログラム.pdf">
+              <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor"
+                  d="M12 3a1 1 0 0 1 1 1v9.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1ZM5 19a1 1 0 1 1 0-2h14a1 1 0 1 1 0 2H5Z" />
+              </svg>
+              プログラムPDFをダウンロード
+            </a>
+            <a class="secondary-button" href="pdf/第40回日本中毒学会東日本地方会_プログラム.pdf" target="_blank" rel="noopener">
+              <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M6 2h9l5 5v15H6V2Zm8 1.8V8h4.2L14 3.8ZM8 12v7h10v-7H8Z" />
+              </svg>
+              PDFを開く
+            </a>
+          </div>
+        </div>
+
+        <div class="program-timeline">
+          <div class="program-milestone">
+            <span class="milestone-time">10:00～10:05</span>
+            <span class="milestone-title">開会挨拶</span>
+          </div>
+          <div class="session-block" id="session-1">
+            <div class="session-header">
+              <span class="session-time">10:05～11:05</span>
+              <h3 class="session-title">一般演題 第1セッション</h3>
+              <span class="session-count">全4演題</span>
+            </div>
+            <ol class="talk-list">
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">10:05～10:20</span>
+                  <span class="talk-number">演題 1</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">1.</span> 非典型的な経過や追加情報から入院後に急性薬物中毒と判明した3例</h4>
+                  <p class="talk-authors">
+                    ○鈴木美麗<sup>1)</sup>、荒木祐一<sup>2)</sup>、飯田航世<sup>1)</sup>、島根瑠唯<sup>1)</sup>、石北悠<sup>1)</sup>、奥澤平明<sup>1)</sup>、成田保和<sup>1)</sup>、星博勝<sup>1)</sup>、阿久津智洋<sup>1)</sup>、鈴木啓介<sup>1)</sup>
+                  </p>
+                  <ul class="talk-affil-list">
+                    <li><sup>1)</sup> 茨城県厚生農業協同組合連合会総合病院土浦協同病院 救命救急センター</li>
+                    <li><sup>2)</sup> 医療法人 平成博愛会 印西総合病院 救急科</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">10:20～10:35</span>
+                  <span class="talk-number">演題 2</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">2.</span> 過量服薬が示唆された重症メトホルミン関連乳酸アシドーシスの1例</h4>
+                  <p class="talk-authors">
+                    ○菅原大貴<sup>1,2)</sup>、藤田友嗣<sup>2,3)</sup>、津田圭介<sup>4)</sup>、鈴木啓生<sup>4)</sup>、前田哲也<sup>4)</sup>、朝賀純一<sup>1,5)</sup>、工藤賢三<sup>1,5)</sup>
+                  </p>
+                  <ul class="talk-affil-list">
+                    <li><sup>1)</sup> 岩手医科大学附属病院 薬剤部</li>
+                    <li><sup>2)</sup> 岩手医科大学 医学部 救急・災害医学講座</li>
+                    <li><sup>3)</sup> 岩手医科大学高度救命救急センター 薬物毒物検査部門</li>
+                    <li><sup>4)</sup> 岩手医科大学 医学部 内科学講座 脳神経内科・老年科分野</li>
+                    <li><sup>5)</sup> 岩手医科大学 薬学部 臨床薬学講座 臨床薬剤学分野</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">10:35～10:50</span>
+                  <span class="talk-number">演題 3</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">3.</span> 抗ヒスタミン薬常用量内服で著明な薬剤性QT延長症候群を来した1例</h4>
+                  <p class="talk-authors">
+                    ○岡崎友香<sup>1)</sup>、林大祐<sup>1)</sup>、髙橋恵理矢<sup>1)</sup>、石橋浩弥<sup>1)</sup>、佐々木潤<sup>1)</sup>、熊谷航一郎<sup>1)</sup>、窪田雅之<sup>2)</sup>、瀬川和彦<sup>2)</sup>、野田隆政<sup>1)</sup>
+                  </p>
+                  <ul class="talk-affil-list">
+                    <li><sup>1)</sup> 国立精神・神経医療研究センター病院 精神診療部</li>
+                    <li><sup>2)</sup> 国立精神・神経医療研究センター病院 循環器内科</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">10:50～11:05</span>
+                  <span class="talk-number">演題 4</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">4.</span> クロベタゾール含有シャンプーの経口摂取後に一過性の内分泌検査値異常を来した1例
+                  </h4>
+                  <p class="talk-authors">○藏田展洋、人見秀、田口茂正、清田和也</p>
+                  <p class="talk-affils">さいたま赤十字病院 高度救命救急センター</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="program-break">
+            <span class="break-time">11:05～11:15</span>
+            <span class="break-title">休憩（10分）</span>
+          </div>
+          <div class="session-block" id="session-2">
+            <div class="session-header">
+              <span class="session-time">11:15～12:30</span>
+              <h3 class="session-title">一般演題 第2セッション</h3>
+              <span class="session-count">全5演題</span>
+            </div>
+            <ol class="talk-list">
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">11:15～11:30</span>
+                  <span class="talk-number">演題 5</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">5.</span> ディーゼル燃料検知管（251U型）が有用であった剖検例の報告</h4>
+                  <p class="talk-authors">○稻葉毬恵、石澤不二雄、阿久澤尚士、佐藤健、高橋遥一郎</p>
+                  <p class="talk-affils">筑波大法医</p>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">11:30～11:45</span>
+                  <span class="talk-number">演題 6</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">6.</span> 質量分析計を用いた希少動物の死因究明</h4>
+                  <p class="talk-authors">○池中良徳</p>
+                  <p class="talk-affils">北大 One Health リサーチセンター</p>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">11:45～12:00</span>
+                  <span class="talk-number">演題 7</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">7.</span> 陽イオン界面活性剤TAMCA中毒事例における代謝物の推定</h4>
+                  <p class="talk-authors">
+                    ○藤田友嗣<sup>1)</sup>、藤野靖久<sup>1)</sup>、菅原大貴<sup>2)</sup>、横藤壽<sup>1)</sup>、眞瀬智彦<sup>1)</sup></p>
+                  <ul class="talk-affil-list">
+                    <li><sup>1)</sup> 岩手医大 救急・災害医学</li>
+                    <li><sup>2)</sup> 岩手医大 薬剤部</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">12:00～12:15</span>
+                  <span class="talk-number">演題 8</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">8.</span>
+                    カフェイン中毒の重症化要因解明に向けた探索的検討：カフェインとその代謝物の動態評価</h4>
+                  <p class="talk-authors">
+                    ○武田紗希<sup>1)</sup>、鈴木剛<sup>2)</sup>、上野智史<sup>2)</sup>、小野寺誠<sup>3)</sup>、伊関憲<sup>2)</sup>、原田一樹<sup>1)</sup>
+                  </p>
+                  <ul class="talk-affil-list">
+                    <li><sup>1)</sup> 福島医大法医学講座</li>
+                    <li><sup>2)</sup> 福島医大救急医療学講座</li>
+                    <li><sup>3)</sup> 福島医大地域救急医療支援講座</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">12:15～12:30</span>
+                  <span class="talk-number">演題 9</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">9.</span> 血中カフェイン濃度の迅速比色測定システムの血清試料への適用</h4>
+                  <p class="talk-authors">
+                    ○石田晃彦<sup>1)</sup>、小曽根遼馬<sup>2)</sup>、菊知龍哉<sup>2)</sup>、真栄城正寿<sup>1)</sup>、安部寛子<sup>3)</sup>、永山智久<sup>4)</sup>、喜屋武玲子<sup>4)</sup>、上條吉人<sup>4)</sup>、渡慶次学<sup>1)</sup>
+                  </p>
+                  <ul class="talk-affil-list">
+                    <li><sup>1)</sup> 北海道大学大学院工学研究院</li>
+                    <li><sup>2)</sup> 北海道大学大学院総合化学研究院</li>
+                    <li><sup>3)</sup> 株式会社バイオデザイン</li>
+                    <li><sup>4)</sup> 埼玉医科大学 医学部 臨床中毒</li>
+                  </ul>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="program-break">
+            <span class="break-time">12:30～13:20</span>
+            <span class="break-title">昼食休憩（50分）</span>
+          </div>
+          <div class="session-block" id="session-3">
+            <div class="session-header">
+              <span class="session-time">13:20～15:05</span>
+              <h3 class="session-title">一般演題 第3セッション</h3>
+              <span class="session-count">全7演題</span>
+            </div>
+            <ol class="talk-list">
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">13:20～13:35</span>
+                  <span class="talk-number">演題 10</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">10.</span> 急性一酸化炭素中毒における最終糖化産物と認知機能との関連</h4>
+                  <p class="talk-authors">○小野寺誠、鈴木剛、伊関憲</p>
+                  <p class="talk-affils">福島県立医科大学高度救命救急センター</p>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">13:35～13:50</span>
+                  <span class="talk-number">演題 11</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">11.</span> オンライン飲酒会中の大量飲酒により死亡した若年成人の剖検例</h4>
+                  <p class="talk-authors">
+                    ○木村文<sup>1)</sup>、森川剛<sup>2)</sup>、森川鮎美<sup>2)</sup>、清田有紗<sup>1)</sup>、藤田さちこ<sup>2)</sup>、高宮正隆<sup>2)</sup>
+                  </p>
+                  <ul class="talk-affil-list">
+                    <li><sup>1)</sup> 岩手医科大学医学部</li>
+                    <li><sup>2)</sup> 岩手医科大学法科学講座法医学分野</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">13:50～14:05</span>
+                  <span class="talk-number">演題 12</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">12.</span> 職業性鉛中毒に経口キレート療法を行い、地域産業保健機関と連携した1例</h4>
+                  <p class="talk-authors">○横藤壽、菅原大貴、藤田友嗣、藤野靖久</p>
+                  <p class="talk-affils">岩手医科大学 救急・災害医学講座</p>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">14:05～14:20</span>
+                  <span class="talk-number">演題 13</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">13.</span> 鉛弾規制下における北海道のワシ類の鉛中毒と複数回曝露の検討</h4>
+                  <p class="talk-authors">
+                    ○丸山瑞貴<sup>1</sup><sup>)</sup>、安達光<sup>2</sup><sup>)</sup>、渡邊有希子<sup>2</sup><sup>)</sup>、齊藤慶輔<sup>2</sup><sup>)</sup>、大津大空<sup>1</sup><sup>)</sup>、栗谷豪<sup>3</sup><sup>)</sup>、池中良徳<sup>1,4,5,6</sup><sup>)</sup>、石塚真由美<sup>1</sup><sup>)</sup>、中山翔太<sup>1,7</sup><sup>)</sup>
+                  </p>
+                  <ul class="talk-affil-list">
+                    <li><sup>1</sup><sup>) </sup>北海道大学大学院獣医学研究院毒性学教室</li>
+                    <li><sup>2</sup><sup>) </sup>猛禽類医学研究所</li>
+                    <li><sup>3</sup><sup>) </sup>北海道大学大学院理学研究院</li>
+                    <li><sup>4</sup><sup>) </sup>北海道大学OneHealthリサーチセンター</li>
+                    <li><sup>5</sup><sup>) </sup>北海道大学獣医学部附属動物病院</li>
+                    <li><sup>6</sup><sup>) </sup>ノースウェスト大学</li>
+                    <li><sup>7</sup><sup>) </sup>ザンビア大学獣医学部院</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">14:20～14:35</span>
+                  <span class="talk-number">演題 14</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">14.</span> キイロスズメバチ多数刺傷に対し早期に血液浄化療法を施行し救命した1例</h4>
+                  <p class="talk-authors">○岩田航右、外川加奈子、人見秀、田口茂正、清田和也</p>
+                  <p class="talk-affils">さいたま赤十字病院 高度救命救急センター</p>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">14:35～14:50</span>
+                  <span class="talk-number">演題 15</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">15.</span> ヒトにおけるイヌ・ネコ用医薬品の誤飲事故の解析</h4>
+                  <p class="talk-authors">○竹内明子、鈴木ゆかり、飯田薫、石井巧真、高野博徳、水谷太郎</p>
+                  <p class="talk-affils">公益財団法人日本中毒情報センター</p>
+                </div>
+              </li>
+              <li class="talk-item">
+                <div class="talk-meta">
+                  <span class="talk-time">14:50～15:05</span>
+                  <span class="talk-number">演題 16</span>
+                </div>
+                <div class="talk-body">
+                  <h4 class="talk-title"><span class="talk-title-num">16.</span> 生成AIが原因植物の推定に寄与したスイセン誤食の1例</h4>
+                  <p class="talk-authors">
+                    ○大塚正<sup>1)</sup>、河合健司<sup>2)</sup>、大杉一平<sup>2)</sup>、鈴木誠<sup>2)</sup>、三島健太郎<sup>2)</sup>、水野慶子<sup>2)</sup>、髙見浩樹<sup>1)</sup>、野村智久<sup>2)</sup>、杉田学<sup>2)</sup>
+                  </p>
+                  <ul class="talk-affil-list">
+                    <li><sup>1)</sup> 順天堂大学医学部附属練馬病院 臨床研修センター</li>
+                    <li><sup>2)</sup> 順天堂大学医学部附属練馬病院 救急・集中治療科</li>
+                  </ul>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="program-break">
+            <span class="break-time">15:05～15:15</span>
+            <span class="break-title">休憩・情報交換（10分）</span>
+          </div>
+          <article class="keynote-card" id="keynote">
+            <div class="keynote-header">
+              <span class="keynote-kicker">Keynote Lecture</span>
+              <span class="keynote-time">15:15～16:15</span>
+            </div>
+            <h3 class="keynote-title">基調講演</h3>
+            <div class="keynote-speaker-wrap">
+              <p class="keynote-speaker">的場光太郎</p>
+              <p class="keynote-affil">北海道大学大学院医学院 社会医学講座 法医学教室</p>
+            </div>
+          </article>
+          <div class="program-milestone">
+            <span class="milestone-time">16:15～16:25</span>
+            <span class="milestone-title">閉会挨拶</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 6. ACCESS / 会場アクセス -->
     <div class="section-wrapper">
       <section class="section" id="access" aria-labelledby="access-title">
         <div class="section-heading">
